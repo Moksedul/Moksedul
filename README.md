@@ -6,6 +6,13 @@ I am a software developer and IT professional with 7+ years of experience buildi
 
 My primary focus is Python, Django, ERP/MIS development, database engineering and IT automation.
 
+### 💻 Featured Projects
+
+- ERP System – Sales, Inventory, Payroll & Finance
+- Biometric Attendance Sync Engine – Automated attendance for 100+ employees
+- Real Estate Web Portal – CRM, Booking & Marketing Reports
+- Lead Management System – Lead Tracking & Follow-ups
+
 ### 🚀 Key Achievements
 
 - Maintained 99.9% infrastructure uptime.
@@ -35,13 +42,6 @@ My primary focus is Python, Django, ERP/MIS development, database engineering an
 - LLM Integration
 - Agentic Automation
 - Web Scraping
-
-### 💻 Featured Projects
-
-- ERP System – Sales, Inventory, Payroll & Finance
-- Biometric Attendance Sync Engine – Automated attendance for 100+ employees
-- Real Estate Web Portal – CRM, Booking & Marketing Reports
-- Lead Management System – Lead Tracking & Follow-ups
 
 ### 🎯 Current Interests
 
