@@ -1,4 +1,4 @@
-# Hi, I'm Moksedul Alam 👋
+# Hello, I'm Moksedul Alam 
 
 ### Software Developer | IT Infrastructure & Enterprise Systems
 
